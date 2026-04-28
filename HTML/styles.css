@@ -1,0 +1,57 @@
+/* Apply basic styling to the page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Center the form */
+form {
+    background-color: #ffffff;
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Heading style */
+h2 {
+    text-align: center;
+}
+
+/* Label styling */
+label {
+    font-weight: bold;
+}
+
+/* Input, select, textarea styling */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Radio buttons alignment */
+input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+/* Submit button styling */
+input[type="submit"] {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #218838;
+}
